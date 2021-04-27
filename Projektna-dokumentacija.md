@@ -3,8 +3,10 @@
 
 	   Iva Kordić
        Mirela Bradvica
-	   Klara Šišić
-                                Projektna dokumentacija iz kolegija Programsko inženjerstvo
+	   Klara Šišić                               
+
+
+#   Projektna dokumentacija iz kolegija Programsko inženjerstvo
 
 
 

@@ -76,7 +76,7 @@ Važno je napomenuti kako svi članovi tima sudjeluju u svakoj aktivnosti, jedin
 ## **Gantogram**
 Na slici ispod je prikazan gantogram.
 
-https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c67aede790361f1ca335239a03782a84fd302a0e/gantogram.png
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c67aede790361f1ca335239a03782a84fd302a0e/gantogram.png)
 
 
 

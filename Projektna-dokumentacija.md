@@ -69,14 +69,14 @@ Tablica 1. Uloge i odgovornosti članova tima
 Terminski plan projekta je prikazan gantogramom, na kojem se vidi redoslijed svih aktivnosti vezanih uz prvu fazu izrade projekta.
 ## **Popis aktivnosti**
 Na slici ispod teksta se nalazi popis aktivnosti.
-
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c67aede790361f1ca335239a03782a84fd302a0e/Aktivnosti.png)
 
 Važno je napomenuti kako svi članovi tima sudjeluju u svakoj aktivnosti, jedino što se razlikuju funkcionalnosti koje svaki član tima treba individualno odraditi i implementirati. 
 
 ## **Gantogram**
 Na slici ispod je prikazan gantogram.
 
-
+https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c67aede790361f1ca335239a03782a84fd302a0e/gantogram.png
 
 
 

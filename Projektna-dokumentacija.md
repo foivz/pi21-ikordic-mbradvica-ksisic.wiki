@@ -1,21 +1,22 @@
-SVEUČILIŠTE U ZAGREBU 
-FAKULTET ORGANIZACIJE I INFORMATIKE U VARAŽDINU
-Pi21-ikordic-mbradvica-ksisic:
-	               Iva Kordić
-               Mirela Bradvica
-	     Klara Šišić
+**                                        SVEUČILIŠTE U ZAGREBU **
 
-Projektna dokumentacija iz kolegija Programsko inženjerstvo
+                           **FAKULTET ORGANIZACIJE I INFORMATIKE U VARAŽDINU**
+**Pi21-ikordic-mbradvica-ksisic:**
+	    ****_ Iva Kordić_****
+             ****_Mirela Bradvica_****
+	     ****_Klara Šišić_****
 
-FunctionBar
-Aplikacija za kafić
+                               **Projektna dokumentacija iz kolegija Programsko inženjerstvo**
 
+                                                           **FunctionBar**
 
-
+                                                       _ Aplikacija za kafić_
 Mentor: 
       Marko Mijač, mag.inf
 
-Varaždin, 2021. 
+                                                         ** Varaždin, 2021. **
+
+
 Sadržaj
 1.	Metodološki pristup	2
 2.	Projektni plan	3
@@ -26,14 +27,15 @@ Sadržaj
 4.	Ponuda	6
 
  
-1.	Metodološki pristup
+**# 1.	Metodološki pristup**
+
 Odabran je vodopadni način razvoja softvera zato što smatramo da je najprikladniji za ovaj projekt, budući da svaki tjedan na predavanjima i labosima učimo novo gradivo te ga odmah možemo primijeniti u praksi (odnosno na ovom projektu). 
 Ono što karakterizira vodopadni razvoj je mogućnost isporuke svake realizirane faze (realiziranog softvera) te povratak samo na prethodnu fazu. Drugim riječima, vrlo je važno kvalitetno i bez grešaka odraditi svako fazu kako bi se u konačnici smanili troškovi projekta, kao i potrebno vrijeme za izradu/isporuku istog. Upravo zbog toga smatramo da je vodopadni način najbolji za nas u ovome projektu. 
 
 			Slika 1. Vodopadni model razvoja softvera
 
  
-2.	Projektni plan
+# 2.Projektni plan
 
 U projektnom planu aplikacije FunctionBar nalazi se prikaz i opis projektnog tima te odgovornosti svakog člana, terminski plan projekta, proračun i konačna ponuda klijentu.
 2.1	Projektni tim
@@ -48,21 +50,25 @@ Mirela Bradvica	Izrada projektne, tehničke i korisničke dokumentacije, specifi
 Klara Šišić	Izrada projektne, tehničke i korisničke dokumentacije, specifikacija korisničkih zahtjeva, modeliranje baze podataka, izrada UML dijagrama, implementacija programskih modula.
 Tablica 1. Uloge i odgovornosti članova tima 
 	Iz tablice pod brojem 1, vidljivo je kako svi članovi tima sudjeluju u svakom dijelu izrade projekta i dokumentacije.
-3.	Terminski plan projekta
+# 3.Terminski plan projekta
+
 Terminski plan projekta je prikazan gantogramom, na kojem se vidi redoslijed svih aktivnosti vezanih uz prvu fazu izrade projekta.
-3.1	Popis aktivnosti
+## 3.1Popis aktivnosti
+
 Na slici ispod teksta se nalazi popis aktivnosti.
  
 
 Važno je napomenuti kako svi članovi tima sudjeluju u svakoj aktivnosti, jedino što se razlikuju funkcionalnosti koje svaki član tima treba individualno odraditi i implementirati. 
 
-3.2	Gantogram
+## 3.2Gantogram
+
 Na slici ispod je prikazan gantogram.
  
 
  
 	
-4.	Ponuda
+# 4.Ponuda
+
 Programskog proizvoda FunctionBar kao potpora za rad kafića
 Poštovani,
 Na temelju Vaših dostavljenih korisničkih zahtjeva, formirali smo ponudu za izradu aplikacije za olakšano vođenje poslovanja Vašeg kafića od strane vlasnika i zaposlenika. U mogućnosti smo izraditi aplikaciju koja je u potpunosti u skladu s Vašim željama i zahtjevima. 

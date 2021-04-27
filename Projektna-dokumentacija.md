@@ -40,7 +40,7 @@ Odabran je vodopadni način razvoja softvera zato što smatramo da je najpriklad
 
 Ono što karakterizira vodopadni razvoj je mogućnost isporuke svake realizirane faze (realiziranog softvera) te povratak samo na prethodnu fazu. Drugim riječima, vrlo je važno kvalitetno i bez grešaka odraditi svako fazu kako bi se u konačnici smanili troškovi projekta, kao i potrebno vrijeme za izradu/isporuku istog. Upravo zbog toga smatramo da je vodopadni način najbolji za nas u ovome projektu. 
 \
-https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c67aede790361f1ca335239a03782a84fd302a0e/pristup.jpg
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c67aede790361f1ca335239a03782a84fd302a0e/pristup.jpg)
 			Slika 1. Vodopadni model razvoja softvera
 
 

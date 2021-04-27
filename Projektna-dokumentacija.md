@@ -1,33 +1,28 @@
-**                                        SVEUČILIŠTE U ZAGREBU **
 
-                           **FAKULTET ORGANIZACIJE I INFORMATIKE U VARAŽDINU**
 **Pi21-ikordic-mbradvica-ksisic:**
-	    ****_ Iva Kordić_****
-             ****_Mirela Bradvica_****
-	     ****_Klara Šišić_****
 
-                               **Projektna dokumentacija iz kolegija Programsko inženjerstvo**
+	   Iva Kordić
+       Mirela Bradvica
+	   Klara Šišić
+                                Projektna dokumentacija iz kolegija Programsko inženjerstvo
 
-                                                           **FunctionBar**
 
-                                                       _ Aplikacija za kafić_
-Mentor: 
-      Marko Mijač, mag.inf
-
-                                                         ** Varaždin, 2021. **
 
 
 Sadržaj
-1.	Metodološki pristup	2
-2.	Projektni plan	3
-2.1	Projektni tim	3
-3.	Terminski plan projekta	4
-3.1	Popis aktivnosti	4
-3.2	Gantogram	5
-4.	Ponuda	6
+1.	Metodološki pristup	
+2.	Projektni plan	
+2.1	Projektni tim	
+3.	Terminski plan projekta	
+  
+    3.1	Popis aktivnosti
+	
+    3.2	Gantogram	
+
+4.	Ponuda	
 
  
-**# 1.	Metodološki pristup**
+#  1.Metodološki pristup
 
 Odabran je vodopadni način razvoja softvera zato što smatramo da je najprikladniji za ovaj projekt, budući da svaki tjedan na predavanjima i labosima učimo novo gradivo te ga odmah možemo primijeniti u praksi (odnosno na ovom projektu). 
 Ono što karakterizira vodopadni razvoj je mogućnost isporuke svake realizirane faze (realiziranog softvera) te povratak samo na prethodnu fazu. Drugim riječima, vrlo je važno kvalitetno i bez grešaka odraditi svako fazu kako bi se u konačnici smanili troškovi projekta, kao i potrebno vrijeme za izradu/isporuku istog. Upravo zbog toga smatramo da je vodopadni način najbolji za nas u ovome projektu. 
@@ -87,3 +82,5 @@ Unaprijed se radujemo suradnji te očekujemo brzi odgovor.
 S poštovanjem, 
 
 
+
+***

@@ -1,1 +1,1 @@
-Welcome to the pi21-ikordic-mbradvica-ksisic wiki!
+Službena dokumentacija tima: pi21-ikordic-mbradvica-ksisic

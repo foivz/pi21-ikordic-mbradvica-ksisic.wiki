@@ -147,6 +147,11 @@ Korisničkoj ulozi _administrator_ bit će omogućena i prikazana tri dodatna gu
 Ova funkcionalnost je dostupna samo korisničkoj ulozi _administrator._ Na glavnoj formi, klikom na gumb **Upravljanje zaposlenima** , otvorit će se nova forma gdje su prikazani podaci o svim zaposlenicima. Klikom na gumb **Izbriši** , moguće je odabranog zaposlenika izbrisati iz baze podataka. Klikom na gumb **Detalji,** otvorit će se prozor sa svim detaljima o odabranom zaposleniku, gdje je moguće iste podatke ažurirati i spremiti. Klikom na gumb **Unesi novog zaposlenika** , otvorit će se forma s praznim poljima za unos novog zaposlenika.
 
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_crud_zaposlenici.vpd.png)
+    
+### 3.1.4 Dijagram klasa
+
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/UML_mirela.vpd.png)
+
   
 ## 3.2 Izdavanje i kreiranje računa, Upravljanje rezervacijama, Naručivanje robe (Iva Kordić)
 
@@ -176,6 +181,9 @@ Klikom na gumb **Upravljanje rezervacijama** na početnoj formi, otvorit će se 
 ### 3.2.4 Slučaj korištenja „Naručivanje robe&quot;
 
 Ova funkcionalnost je dostupna samo korisničkoj ulozi _administrator_. Na početnoj formi, klikom na gumb **Naručivanje robe** , otvara se forma u kojoj je moguće odabrati dobavljača, željeni artikl i njegovu količinu. Klikom na gumb **Naruči** , kreira se nova narudžbenica s unesenim artiklima i količinama te sustav automatski izračuna konačnu cijenu narudžbenice. Moguće je i odustati od narudžbe, klikom na gumb **Odustani** , nakon čega će se forma za kreiranje narudžbenice zatvoriti.
+
+### 3.2.5 Dijagram klasa
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/uml_iva.vpd.png)
 
   
 ## 3.3 Zaprimanje robe, Kreiranje inventurne liste, Statistika (Klara Šišić)
@@ -210,3 +218,7 @@ Nakon provođenja inventure, klikom na gumb **Ažuriraj stanje** u formi Inventu
 ### 3.3.5 Slučaj korištenja „Statistika&quot;
 
 Funkcionalnost Statistika je dostupna samo korisničkoj ulozi _administrator_. Na početnoj formi, klikom na gumb **Statistika** , otvorit će se nova forma sa izvještajima poslovanja u nekom periodu vremena, a koji pružaju potporu pri vođenju poslovanja kafića/ugostiteljskog objekta.
+
+### 3.3.6 Dijagram klasa
+
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/UML_klara.png)

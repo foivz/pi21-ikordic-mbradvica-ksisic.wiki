@@ -220,5 +220,5 @@ Nakon provođenja inventure, klikom na gumb **Ažuriraj stanje** u formi Inventu
 Funkcionalnost Statistika je dostupna samo korisničkoj ulozi _administrator_. Na početnoj formi, klikom na gumb **Statistika** , otvorit će se nova forma sa izvještajima poslovanja u nekom periodu vremena, a koji pružaju potporu pri vođenju poslovanja kafića/ugostiteljskog objekta.
 
 ### 3.3.6 Dijagram klasa
-
+Klase i odgovornosti za koje sam ja zadužena su označene zelenom bojom. Budući da se one nadovezuju na već prije izrađene klase od kolegica, stavljene su kao kontekst zbog jasnoće.
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/UML_klara.png)

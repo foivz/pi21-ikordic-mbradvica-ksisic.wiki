@@ -52,7 +52,17 @@ Kao što je već spomenuto, rad aplikacije je ovisan o bazi podataka koja sadrž
     
 ### 2.1.4 Funkcionalnosti programskog proizvoda
 
-----TABLICA ----GIT!
+Oznaka | Naziv | Kratki opis | Odgovorni član tima
+------ | ----- | ----------- | -------------------
+F01    |Registracija i prijava | Registracija i prijava u sustav s dvije različite uloge,administrator i obican korisnik. Administrator ima veću razinu ovlasti te može obavljati funkcionalnosti poput upravljanja artiklima, zaposlenicima, storniranja računa itd.| Mirela Bradvica
+F02 | Upravljanje artiklima | Upravljanje artiklima služi za CRUD operacije nad artiklima kojima kafić raspolaže | Mirela Bradvica
+F03 | Upravljanje zaposlenicima | Upravljanje zaposlenicima služi za kreiranje i održavanje korisničkih računa s kojima se moguće prijaviti u sustav, kao i promjena postojećih uloga | Mirela Bradvica
+F04 | Izdavanje i kreiranje računa | Izdavanje i kreiranje računa služi za kreiranje,izdavanje i potencijalno storniranje računa | Iva Kordić
+F05 | Upravljanje rezervacijama| Mogućnost da se obavi rezervacija stola, što se evidentira u sustavu | Iva Kordić
+F06 | Naručivanje robe | Funkcionalnost služi za naručivanje robe, odnosno za kreiranje narudžbenica | Iva Kordić
+F07 | Zaprimanje robe | Funkcionalnost služi za evidentrianje zaprimljene robe | Klara Šišić
+F08 | Inventura | Funkcionalnost za proveđenje inventure | Klara Šišić
+F09 | Statistika | Služi za generiranje raznih izvještaja o poslovanju kafića u nekom vremenskom periodu | Klara Šišić
 
     
 ### 2.1.5 Potrebna predznanja

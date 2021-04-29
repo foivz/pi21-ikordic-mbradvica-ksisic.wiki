@@ -117,7 +117,7 @@ Prilikom izrade svake aplikacije, potrebno je obratiti pažnju i ispoštovati os
 
 Ova cjelina obuhvaća sve funckionalnosti za koje je odgovorna Mirela Bradvica. Navedene funkcionalnosti rezultiraju sljedećim slučajevima korištenja:
 
-![](RackMultipart20210428-4-hdduts_html_519ef4574807f146.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/00b3970ab7719c5410338a77611493a77c01bc88/useCase_Mirela.png)
 
     
 ### 3.1.1 Slučaj korištenja „Prijava u sustav&quot;
@@ -157,7 +157,7 @@ Ova funkcionalnost je dostupna samo korisničkoj ulozi _administrator._ Na glavn
 
 Ova cjelina obuhvaća sve funckionalnosti za koje je odgovorna Iva Kordić. Navedene funkcionalnosti rezultiraju sljedećim slučajevima korištenja:
 
-![](RackMultipart20210428-4-hdduts_html_c9003869ee4c116b.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/00b3970ab7719c5410338a77611493a77c01bc88/useCase_Iva.png)
 
     
 ### 3.2.1 Slučaj korištenja „Izdavanje i kreiranje računa&quot;
@@ -190,7 +190,7 @@ Ova funkcionalnost je dostupna samo korisničkoj ulozi _administrator_. Na poče
 
 Ova cjelina obuhvaća sve funckionalnosti za koje je odgovorna Klara Šišić. Navedene funkcionalnosti rezultiraju sljedećim slučajevima korištenja:
 
-![](RackMultipart20210428-4-hdduts_html_9ae78315ffebb1df.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/00b3970ab7719c5410338a77611493a77c01bc88/useCase_Klara.png)
 
     
 ### 3.3.1 Slučaj korištenja „Zaprimanje robe&quot;

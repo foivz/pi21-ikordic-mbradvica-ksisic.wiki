@@ -123,6 +123,8 @@ Ova cjelina obuhvaća sve funckionalnosti za koje je odgovorna Mirela Bradvica. 
 
 Za korištenje aplikacije, potrebno se prijaviti u sustav pravilnim unosom korisničkog imena i lozinke. Prilikom pokretanja aplikacija, prvo se prikazuje forma za prijavu gdje je potrebno unijeti korisničko ime i lozinku. Ukoliko se unese ispravna kombinacija lozinke i korisničkog imena, otvara se glavna početna forma gdje su dostupne funkcionalnosti (ovisno s kojom ulogom se prijavi u sustav). Ukoliko se unese neispravna kombinacija lozinke i korisničkog imena, korisniku se ispisuje poruka o neuspješnosti prijave.
 
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnost_prijava.vpd.png)
+
     
 ### 3.1.2 Slučaj korištenja „Upravljanje artiklima&quot;
 
@@ -143,6 +145,7 @@ Korisničkoj ulozi _administrator_ bit će omogućena i prikazana tri dodatna gu
 
 Ova funkcionalnost je dostupna samo korisničkoj ulozi _administrator._ Na glavnoj formi, klikom na gumb **Upravljanje zaposlenima** , otvorit će se nova forma gdje su prikazani podaci o svim zaposlenicima. Klikom na gumb **Izbriši** , moguće je odabranog zaposlenika izbrisati iz baze podataka. Klikom na gumb **Detalji,** otvorit će se prozor sa svim detaljima o odabranom zaposleniku, gdje je moguće iste podatke ažurirati i spremiti. Klikom na gumb **Unesi novog zaposlenika** , otvorit će se forma s praznim poljima za unos novog zaposlenika.
 
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_crud_zaposlenici.vpd.png)
   
 ## 3.2 Izdavanje i kreiranje računa, Upravljanje rezervacijama, Naručivanje robe (Iva Kordić)
 
@@ -155,6 +158,8 @@ Ova cjelina obuhvaća sve funckionalnosti za koje je odgovorna Iva Kordić. Nave
 
 Nakon što se odaberu željeni artikli i njihova količina, klikom na gumb **Kreiraj račun** , kreira se novi račun s navedenim artiklima, njihovim količinama te ukupnim iznosom. Nakon kreiranja računa, artikli se umanjuju na skladištu za količinu koja se nalazi na računu. Također, moguće je vidjeti popis izdanih računa klikom na gumb **Računi** na početnoj formi.
 
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnost_racuni.vpd.png)
+
     
 ### 3.2.2 Slučaj korištenja „Storniranje računa&quot;
 
@@ -164,6 +169,7 @@ Ukoliko je neki račun pogrešno kreiran, odnosno pogreškom su se krivi artikli
 ### 3.2.3 Slučaj korištenja „Upravljanje rezervacijama&quot;
 
 Klikom na gumb **Upravljanje rezervacijama** na početnoj formi, otvorit će se nova forma gdje se ispisuju sve aktivne rezervacije i broj stola za koji se odnose, kao i podaci o osobi koja je rezervirala stol. Svaka rezervacija se klikom na gumb **Izbriši,** uklanja iz sustava. Klikom na gumb **Unesi rezervaciju,** moguće je unijeti novu rezervaciju, ali samo za one stolove koju su slobodni (aplikacija će ih prikazati).
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_rezervacije.png)
 
     
 ### 3.2.4 Slučaj korištenja „Naručivanje robe&quot;
@@ -182,6 +188,7 @@ Ova cjelina obuhvaća sve funckionalnosti za koje je odgovorna Klara Šišić. N
 
 Funkcionalnost zaprimanje robe je dostupna korisničkoj ulozi _administrator_. Klikom na gumb **Narudžbenice** , moguće je dobiti uvid u sve kreirane narudžbenice u sustavu. Prilikom zaprimanja robe, uspoređuje se poklapanje pristigle robe s artiklima i količinama u narudžbenici. Ukoliko se pristigla i naručena roba poklapa, moguće je klikom na gumb **Zaprimi** maknuti narudžbenicu s popisa, što zapravo označava uspješno zaprimanje robe.
 
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_zaprimanjeRobe.png)
     
 ### 3.3.2 Slučaj korištenja „Brisanje narudžbenice&quot;
 
@@ -192,6 +199,7 @@ Klikom na gumb **Izbriši** u formi Narudžbenice, moguće je izbrisati željenu
 
 Funkcionalnost kreiranje inventurne liste je dostupna svim korisničkim ulogama. Klikom na gumb **Inventura** , otvara se nova forma gdje je moguće dodati artikle iz skočnog izbornika za koje se želi provesti inventura. Odabirom željenog artikla, pored njega se ispisuje trenutna količina tog artikla u sustavu. Nakon utvrđivanja stvarne količine tog artikla, upisuje se stvarno stanje u polje, nakon čega aplikacija automatski izračuna razliku između količine u sustavu i stvarne količine.
 
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_inventura.vpd.png)
     
 ### 3.3.4 Slučaj korištenja „Ažuriranje stanja na skladištu&quot;
 

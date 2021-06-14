@@ -228,7 +228,7 @@ Klase i odgovornosti za koje sam ja zadužena su označene zelenom bojom. Buduć
 
 ## Specifikacija projekta
 Korisničko ime | Lozinka | Vrsta uloge
------- | ----- | ----------- | -------------------
+------ | ----- | ----------- 
 F01    |Registracija i prijava | Registracija i prijava u sustav s dvije različite uloge,administrator i obican korisnik. Administrator ima veću razinu ovlasti te može obavljati funkcionalnosti poput upravljanja artiklima, zaposlenicima, storniranja računa itd.
 F02 | Upravljanje artiklima | Upravljanje artiklima služi za CRUD operacije nad artiklima kojima kafić raspolaže | Mirela Bradvica
 F03 | Upravljanje zaposlenicima | Upravljanje zaposlenicima služi za kreiranje i održavanje korisničkih računa s kojima se moguće prijaviti u sustav, kao i promjena postojećih uloga 

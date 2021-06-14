@@ -209,7 +209,7 @@ Klikom na gumb **Izbriši** u formi Narudžbenice, moguće je izbrisati željenu
 
 Funkcionalnost kreiranje inventurne liste je dostupna svim korisničkim ulogama. Klikom na gumb **Inventura** , otvara se nova forma gdje je moguće dodati artikle iz skočnog izbornika za koje se želi provesti inventura. Odabirom željenog artikla, pored njega se ispisuje trenutna količina tog artikla u sustavu. Nakon utvrđivanja stvarne količine tog artikla, upisuje se stvarno stanje u polje, nakon čega aplikacija automatski izračuna razliku između količine u sustavu i stvarne količine.
 
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_inventura.vpd.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/aktivnosti_inventura.png)
     
 ### 3.3.4 Slučaj korištenja „Ažuriranje stanja na skladištu&quot;
 

@@ -227,16 +227,16 @@ Klase i odgovornosti za koje sam ja zadužena su označene zelenom bojom. Buduć
 
 
 ## Specifikacija projekta
-Oznaka | Naziv | Kratki opis | Odgovorni član tima
+Korisničko ime | Lozinka | Vrsta uloge
 ------ | ----- | ----------- | -------------------
-F01    |Registracija i prijava | Registracija i prijava u sustav s dvije različite uloge,administrator i obican korisnik. Administrator ima veću razinu ovlasti te može obavljati funkcionalnosti poput upravljanja artiklima, zaposlenicima, storniranja računa itd.| Mirela Bradvica
+F01    |Registracija i prijava | Registracija i prijava u sustav s dvije različite uloge,administrator i obican korisnik. Administrator ima veću razinu ovlasti te može obavljati funkcionalnosti poput upravljanja artiklima, zaposlenicima, storniranja računa itd.
 F02 | Upravljanje artiklima | Upravljanje artiklima služi za CRUD operacije nad artiklima kojima kafić raspolaže | Mirela Bradvica
-F03 | Upravljanje zaposlenicima | Upravljanje zaposlenicima služi za kreiranje i održavanje korisničkih računa s kojima se moguće prijaviti u sustav, kao i promjena postojećih uloga | Mirela Bradvica
-F04 | Izdavanje i kreiranje računa | Izdavanje i kreiranje računa služi za kreiranje,izdavanje i potencijalno storniranje računa | Iva Kordić
-F05 | Upravljanje rezervacijama| Mogućnost da se obavi rezervacija stola, što se evidentira u sustavu | Iva Kordić
-F06 | Naručivanje robe | Funkcionalnost služi za naručivanje robe, odnosno za kreiranje narudžbenica | Iva Kordić
-F07 | Zaprimanje robe | Funkcionalnost služi za evidentrianje zaprimljene robe | Klara Šišić
-F08 | Inventura | Funkcionalnost za proveđenje inventure | Klara Šišić
-F09 | Statistika | Služi za generiranje raznih izvještaja o poslovanju kafića u nekom vremenskom periodu | Klara Šišić
+F03 | Upravljanje zaposlenicima | Upravljanje zaposlenicima služi za kreiranje i održavanje korisničkih računa s kojima se moguće prijaviti u sustav, kao i promjena postojećih uloga 
+F04 | Izdavanje i kreiranje računa | Izdavanje i kreiranje računa služi za kreiranje,izdavanje i potencijalno storniranje računa
+F05 | Upravljanje rezervacijama| Mogućnost da se obavi rezervacija stola, što se evidentira u sustavu 
+F06 | Naručivanje robe | Funkcionalnost služi za naručivanje robe, odnosno za kreiranje narudžbenica 
+F07 | Zaprimanje robe | Funkcionalnost služi za evidentrianje zaprimljene robe 
+F08 | Inventura | Funkcionalnost za proveđenje inventure 
+F09 | Statistika | Služi za generiranje raznih izvještaja o poslovanju kafića u nekom vremenskom periodu 
 
 

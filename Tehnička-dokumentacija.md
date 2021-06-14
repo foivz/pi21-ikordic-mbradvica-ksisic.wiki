@@ -125,7 +125,7 @@ Ova cjelina obuhvaća sve funckionalnosti za koje je odgovorna Mirela Bradvica. 
 Za korištenje aplikacije, potrebno se prijaviti u sustav pravilnim unosom korisničkog imena i lozinke. Prilikom pokretanja aplikacija, prvo se prikazuje forma za prijavu gdje je potrebno unijeti korisničko ime i lozinku. Ukoliko se unese ispravna kombinacija lozinke i korisničkog imena, otvara se glavna početna forma gdje su dostupne funkcionalnosti (ovisno s kojom ulogom se prijavi u sustav). Ukoliko se unese neispravna kombinacija lozinke i korisničkog imena, korisniku se ispisuje poruka o neuspješnosti prijave.
 
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnost_prijava.vpd.png)
-
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/mirela_sequence.png)
     
 ### 3.1.2 Slučaj korištenja „Upravljanje artiklima&quot;
 

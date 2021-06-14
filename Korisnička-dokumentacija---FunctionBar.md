@@ -1,6 +1,4 @@
-**Korisnička dokumentacija**
-
-**-aplikacija FunctionBar**
+# Korisnička dokumentacija
 
 **1. Prijava u sustav**
 

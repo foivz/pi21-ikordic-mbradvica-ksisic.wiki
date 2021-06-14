@@ -224,3 +224,18 @@ Funkcionalnost Statistika je dostupna samo korisničkoj ulozi _administrator_. N
 ### 3.3.6 Dijagram klasa
 Klase i odgovornosti za koje sam ja zadužena su označene zelenom bojom. Budući da se one nadovezuju na već prije izrađene klase od kolegica, stavljene su kao kontekst zbog jasnoće.
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/UML_klara.png)
+
+
+## Podaci za prijavu u aplikaciju
+Korisničko ime| lozinka| Vrsta uloge
+------ | ----- | ----------- | -------------------
+ihorvat   |admin | administrator
+F02 | Upravljanje artiklima | Upravljanje artiklima služi za CRUD operacije nad artiklima kojima kafić raspolaže | Mirela Bradvica
+F03 | Upravljanje zaposlenicima | Upravljanje zaposlenicima služi za kreiranje i održavanje korisničkih računa s kojima se moguće prijaviti u sustav, kao i promjena postojećih uloga | Mirela Bradvica
+F04 | Izdavanje i kreiranje računa | Izdavanje i kreiranje računa služi za kreiranje,izdavanje i potencijalno storniranje računa | Iva Kordić
+F05 | Upravljanje rezervacijama| Mogućnost da se obavi rezervacija stola, što se evidentira u sustavu | Iva Kordić
+F06 | Naručivanje robe | Funkcionalnost služi za naručivanje robe, odnosno za kreiranje narudžbenica | Iva Kordić
+F07 | Zaprimanje robe | Funkcionalnost služi za evidentrianje zaprimljene robe | Klara Šišić
+F08 | Inventura | Funkcionalnost za proveđenje inventure | Klara Šišić
+F09 | Statistika | Služi za generiranje raznih izvještaja o poslovanju kafića u nekom vremenskom periodu | Klara Šišić
+

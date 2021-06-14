@@ -110,7 +110,7 @@ Prilikom izrade svake aplikacije, potrebno je obratiti pažnju i ispoštovati os
 
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/ERA_FunctionBar.png)
 
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/useCase.vpd.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/useCase.png)
 
   
 ## 3.1 Registracija i prijava, upravljanje artiklima, upravljanje zaposlenicima (Mirela Bradvica)

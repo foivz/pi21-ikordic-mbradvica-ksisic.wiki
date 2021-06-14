@@ -177,6 +177,7 @@ Ukoliko je neki račun pogrešno kreiran, odnosno pogreškom su se krivi artikli
 Klikom na gumb **Upravljanje rezervacijama** na početnoj formi, otvorit će se nova forma gdje se ispisuju sve aktivne rezervacije i broj stola za koji se odnose, kao i podaci o osobi koja je rezervirala stol. Svaka rezervacija se klikom na gumb **Izbriši,** uklanja iz sustava. Klikom na gumb **Unesi rezervaciju,** moguće je unijeti novu rezervaciju, ali samo za one stolove koju su slobodni (aplikacija će ih prikazati).
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_rezervacije.png)
 
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/iva_sequence.vpd.png)
     
 ### 3.2.4 Slučaj korištenja „Naručivanje robe&quot;
 

@@ -226,17 +226,11 @@ Klase i odgovornosti za koje sam ja zadužena su označene zelenom bojom. Buduć
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/UML_klara.png)
 
 
-## Specifikacija projekta
+## Podaci za prijavu u sustav
 Korisničko ime | Lozinka | Vrsta uloge
 ------ | ----- | ----------- 
-F01    |Registracija i prijava | Registracija i prijava u sustav s dvije različite uloge,administrator i obican korisnik. Administrator ima veću razinu ovlasti te može obavljati funkcionalnosti poput upravljanja artiklima, zaposlenicima, storniranja računa itd.
-F02 | Upravljanje artiklima | Upravljanje artiklima služi za CRUD operacije nad artiklima kojima kafić raspolaže | Mirela Bradvica
-F03 | Upravljanje zaposlenicima | Upravljanje zaposlenicima služi za kreiranje i održavanje korisničkih računa s kojima se moguće prijaviti u sustav, kao i promjena postojećih uloga 
-F04 | Izdavanje i kreiranje računa | Izdavanje i kreiranje računa služi za kreiranje,izdavanje i potencijalno storniranje računa
-F05 | Upravljanje rezervacijama| Mogućnost da se obavi rezervacija stola, što se evidentira u sustavu 
-F06 | Naručivanje robe | Funkcionalnost služi za naručivanje robe, odnosno za kreiranje narudžbenica 
-F07 | Zaprimanje robe | Funkcionalnost služi za evidentrianje zaprimljene robe 
-F08 | Inventura | Funkcionalnost za proveđenje inventure 
-F09 | Statistika | Služi za generiranje raznih izvještaja o poslovanju kafića u nekom vremenskom periodu 
+ihorvat    |admin | Administrator
+mstrlek| mstrlek123 | Korisnik
+
 
 

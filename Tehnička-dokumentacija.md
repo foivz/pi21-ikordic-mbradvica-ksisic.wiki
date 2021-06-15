@@ -150,7 +150,7 @@ Ova funkcionalnost je dostupna samo korisničkoj ulozi _administrator._ Na glavn
     
 ### 3.1.4 Dijagram klasa
 
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/UML_mirela.vpd.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/mirela_uml.vpd%20(1).png)
 
   
 ## 3.2 Izdavanje i kreiranje računa, Upravljanje rezervacijama, Naručivanje robe (Iva Kordić)
@@ -184,7 +184,7 @@ Klikom na gumb **Upravljanje rezervacijama** na početnoj formi, otvorit će se 
 Ova funkcionalnost je dostupna samo korisničkoj ulozi _administrator_. Na početnoj formi, klikom na gumb **Naručivanje robe** , otvara se forma u kojoj je moguće odabrati dobavljača, željeni artikl i njegovu količinu. Klikom na gumb **Naruči** , kreira se nova narudžbenica s unesenim artiklima i količinama te sustav automatski izračuna konačnu cijenu narudžbenice. Moguće je i odustati od narudžbe, klikom na gumb **Odustani** , nakon čega će se forma za kreiranje narudžbenice zatvoriti.
 
 ### 3.2.5 Dijagram klasa
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/uml_iva.vpd.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/uml_iva.vpd%20(2).png)
 
   
 ## 3.3 Zaprimanje robe, Kreiranje inventurne liste, Statistika (Klara Šišić)
@@ -223,7 +223,7 @@ Funkcionalnost Statistika je dostupna samo korisničkoj ulozi _administrator_. N
 
 ### 3.3.6 Dijagram klasa
 Klase i odgovornosti za koje sam ja zadužena su označene zelenom bojom. Budući da se one nadovezuju na već prije izrađene klase od kolegica, stavljene su kao kontekst zbog jasnoće.
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/UML_klara.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/UML_klara..vpd.png)
 
 
 ## Podaci za prijavu u sustav

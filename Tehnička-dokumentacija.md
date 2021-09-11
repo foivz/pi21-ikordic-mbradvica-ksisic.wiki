@@ -191,7 +191,7 @@ Ova funkcionalnost je dostupna samo korisničkoj ulozi _administrator_. Na poče
 
 Ova cjelina obuhvaća sve funkcionalnosti za koje je odgovorna Klara Šišić. Navedene funkcionalnosti rezultiraju sljedećim slučajevima korištenja:
 
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/00b3970ab7719c5410338a77611493a77c01bc88/useCase.vpd.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/00b3970ab7719c5410338a77611493a77c01bc88/useCase..Klara.vpd.png)
 
     
 ### 3.3.1 Slučaj korištenja „Zaprimanje robe&quot;

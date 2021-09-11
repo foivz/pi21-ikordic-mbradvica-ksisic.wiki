@@ -223,7 +223,7 @@ Funkcionalnost Statistika je dostupna samo korisničkoj ulozi _administrator_. N
 
 ### 3.3.6 Dijagram klasa
 Klase i odgovornosti za koje sam ja zadužena su označene zelenom bojom. Budući da se one nadovezuju na već prije izrađene klase od kolegica, stavljene su kao kontekst zbog jasnoće.
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/UML_klara..vpd.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/UML_klara.png)
 
 
 ## Podaci za prijavu u sustav

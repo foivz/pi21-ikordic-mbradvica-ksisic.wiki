@@ -189,9 +189,9 @@ Ova funkcionalnost je dostupna samo korisničkoj ulozi _administrator_. Na poče
   
 ## 3.3 Zaprimanje robe, Kreiranje inventurne liste, Statistika (Klara Šišić)
 
-Ova cjelina obuhvaća sve funckionalnosti za koje je odgovorna Klara Šišić. Navedene funkcionalnosti rezultiraju sljedećim slučajevima korištenja:
+Ova cjelina obuhvaća sve funkcionalnosti za koje je odgovorna Klara Šišić. Navedene funkcionalnosti rezultiraju sljedećim slučajevima korištenja:
 
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/00b3970ab7719c5410338a77611493a77c01bc88/useCase_Klara.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/00b3970ab7719c5410338a77611493a77c01bc88/useCase.vpd.png)
 
     
 ### 3.3.1 Slučaj korištenja „Zaprimanje robe&quot;

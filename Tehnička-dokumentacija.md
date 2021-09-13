@@ -199,7 +199,7 @@ Ova cjelina obuhvaća sve funkcionalnosti za koje je odgovorna Klara Šišić. N
 Funkcionalnost zaprimanje robe je dostupna korisničkoj ulozi _administrator_. Klikom na gumb **Narudžbenice** , moguće je dobiti uvid u sve kreirane narudžbenice u sustavu. Prilikom zaprimanja robe, uspoređuje se poklapanje pristigle robe s artiklima i količinama u narudžbenici. Ukoliko se pristigla i naručena roba poklapa, moguće je klikom na gumb **Zaprimi** maknuti narudžbenicu s popisa, što zapravo označava uspješno zaprimanje robe.
 
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_zaprimanjeRobe.png)
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/klara_sequence.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/dijagramSlijeda_klara.png)
     
 ### 3.3.2 Slučaj korištenja „Brisanje narudžbenice&quot;
 

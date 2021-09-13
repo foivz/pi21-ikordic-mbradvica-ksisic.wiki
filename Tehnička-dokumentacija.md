@@ -200,12 +200,7 @@ Funkcionalnost zaprimanje robe je dostupna korisničkoj ulozi _administrator_. K
 
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_zaprimanjeRobe.png)
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/dijagramSlijeda_klara.png)
-    
-### 3.3.2 Slučaj korištenja „Brisanje narudžbenice&quot;
-
-Klikom na gumb **Izbriši** u formi Narudžbenice, moguće je izbrisati željenu narudžbenicu čime se automatski brišu sve njezine stavke iz baze.
-
-    
+     
 ### 3.3.3 Slučaj korištenja „Kreiranje inventurne liste&quot;
 
 Funkcionalnost kreiranje inventurne liste je dostupna svim korisničkim ulogama. Klikom na gumb **Inventura** , otvara se nova forma gdje je moguće dodati artikle iz skočnog izbornika za koje se želi provesti inventura. Odabirom željenog artikla, pored njega se ispisuje trenutna količina tog artikla u sustavu. Nakon utvrđivanja stvarne količine tog artikla, upisuje se stvarno stanje u polje, nakon čega aplikacija automatski izračuna razliku između količine u sustavu i stvarne količine.

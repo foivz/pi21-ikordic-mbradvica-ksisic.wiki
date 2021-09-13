@@ -108,7 +108,7 @@ Prilikom izrade svake aplikacije, potrebno je obratiti pažnju i ispoštovati os
 # 3. Dizajn programskog rješenja
  Budući da je cijeli tim sudjelovao u izradi ERA modela te implementiranju istog u bazu podataka, ovdje će se prikazati čitav ERA model, a ne pojedinačno dio po dio za svakog člana tima. 
 
-![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/ERA_FunctionBar.png)
+![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/ERA_dijagram_FunctionBar.png)
 
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/useCase.png)
 

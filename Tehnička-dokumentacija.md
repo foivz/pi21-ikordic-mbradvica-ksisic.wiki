@@ -201,22 +201,22 @@ Funkcionalnost zaprimanje robe je dostupna korisničkoj ulozi _administrator_. K
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/c40338197e9adcb7664d6fcbaab316748a35c07b/aktivnosti_zaprimanjeRobe.png)
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/dijagramSlijeda_klara.png)
      
-### 3.3.3 Slučaj korištenja „Kreiranje inventurne liste&quot;
+### 3.3.2 Slučaj korištenja „Kreiranje inventurne liste&quot;
 
 Funkcionalnost kreiranje inventurne liste je dostupna svim korisničkim ulogama. Klikom na gumb **Inventura** , otvara se nova forma gdje je moguće dodati artikle iz skočnog izbornika za koje se želi provesti inventura. Odabirom željenog artikla, pored njega se ispisuje trenutna količina tog artikla u sustavu. Nakon utvrđivanja stvarne količine tog artikla, upisuje se stvarno stanje u polje, nakon čega aplikacija automatski izračuna razliku između količine u sustavu i stvarne količine.
 
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/aktivnosti_inventura.png)
     
-### 3.3.4 Slučaj korištenja „Ažuriranje stanja na skladištu&quot;
+### 3.3.3 Slučaj korištenja „Ažuriranje stanja na skladištu&quot;
 
 Nakon provođenja inventure, klikom na gumb **Ažuriraj stanje** u formi Inventura, sustav usklađuje i zapisuje rezultat inventure. Drugim riječima, količina nekog artikla se može povećati, smanjiti ili ostati ista, ovisno o tome je li došlo do inventurnog manjka/viška.
 
     
-### 3.3.5 Slučaj korištenja „Statistika&quot;
+### 3.3.4 Slučaj korištenja „Statistika&quot;
 
 Funkcionalnost Statistika je dostupna samo korisničkoj ulozi _administrator_. Na početnoj formi, klikom na gumb **Statistika** , otvorit će se nova forma sa izvještajima poslovanja u nekom periodu vremena, a koji pružaju potporu pri vođenju poslovanja kafića/ugostiteljskog objekta.
 
-### 3.3.6 Dijagram klasa
+### 3.3.5 Dijagram klasa
 Klase i odgovornosti za koje sam ja zadužena su označene zelenom bojom. Budući da se one nadovezuju na već prije izrađene klase od kolegica, stavljene su kao kontekst zbog jasnoće.
 ![](https://github.com/foivz/pi21-ikordic-mbradvica-ksisic/blob/master/UML_klara_fin.png)
 
